@@ -1,18 +1,33 @@
-## Authentication & Authorization  
+# Authentication & Authorization  
 
-### IAM tool
+## OAuth 2.0
+https://oauth.net/2/  
 
-+ MaxKey  
+### PKCE
++ RFC 7636: Proof Key for Code Exchange  
+    https://oauth.net/2/pkce/  
+
+
+### OAuth 2.0 教程
++ OAuth 2.0 的一个简单解释  
+    https://www.ruanyifeng.com/blog/2019/04/oauth_design.html  
+
++ OAuth 2.0 的四种方式  
+    https://www.ruanyifeng.com/blog/2019/04/oauth-grant-types.html  
+
++ GitHub OAuth 第三方登录示例教程  
+    https://www.ruanyifeng.com/blog/2019/04/github-oauth.html  
+
+## IAM tool
+### MaxKey  
 https://www.maxkey.top/doc/docs/intro  
 https://github.com/dromara/MaxKey  
 
-+ KeyCloak  
+### KeyCloak  
 https://www.keycloak.org/guides  
 https://github.com/keycloak/keycloak  
 
-
-
-### Generic
+## Generic
 + Authenticate doc by Auth0  
 https://auth0.com/docs/authenticate  
 
@@ -37,7 +52,7 @@ https://developer.okta.com/docs/guides/validate-access-tokens/dotnet/main/
 + Stateful vs Stateless Authentication  
 https://github.com/OpenIdentityPlatform/OpenAM/wiki/Stateful-vs-Stateless-Authentication  
 
-### Vault authentication  
+## Vault authentication  
 + Kubernetes auth method  
 https://developer.hashicorp.com/vault/docs/v1.15.x/auth/kubernetes  
 
@@ -47,12 +62,7 @@ https://developer.hashicorp.com/vault/docs/v1.15.x/auth/jwt/oidc-providers/kuber
 + Why a cluster role binding is needed in k8s-vault integration  
 https://wlwan.medium.com/why-a-cluster-role-binding-is-needed-in-k8s-vault-integration-82b5aefc4d81  
 
-#### OAuth 2.0
-https://oauth.net/2/  
 
-#### PKCE
-+ RFC 7636: Proof Key for Code Exchange  
-    https://oauth.net/2/pkce/  
 
 ### Quarkus
 #### Concept
