@@ -18,7 +18,7 @@
     - [Tools](/networking/tools.md)
 - Architecture Design
     - [Concept](/architecture_design/kb.md)
-    - [Microservices Demo](/architecture_design/microservices_demo/microservices_demo)
+    - [Microservices Demo](/architecture_design/microservices_demo/reference.md)
 - Cloud
     - GCP
         - [Knowledge Base](/cloud/gcp/kbs.md)
